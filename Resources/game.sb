@@ -1,0 +1,20 @@
+(version 1)
+(allow default)
+(deny network-outbound (remote ip))
+(deny network-inbound (local ip))
+(deny file-write*
+  (require-all
+    (require-not (subpath (param "STORAGE")))
+    (require-not (subpath (param "WINE_SOCKET")))
+    (require-not (literal "/dev/null"))))
+(deny file-read-data
+  (require-all
+    (subpath (param "USER_DIR"))
+    (require-not (subpath (param "GAME_DIR")))
+    (require-not (subpath (param "STORAGE")))
+    (require-not (subpath (param "RUNTIME")))))
+(deny file-read-data
+  (require-all
+    (subpath (param "SUPPORT"))
+    (require-not (subpath (param "STORAGE")))
+    (require-not (subpath (param "RUNTIME")))))

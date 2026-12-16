@@ -1,0 +1,8 @@
+/dist/
+.DS_Store
+*.app
+*.exe
+*.dll
+*.zip
+*.tar.*
+.mac-runtime/

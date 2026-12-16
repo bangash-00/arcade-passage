@@ -1,0 +1,7 @@
+# Third-party notices
+
+The launcher downloads the runtime directly from its maintainers. The launcher ZIP includes the app and this notice. License and copyright files shipped by upstream remain with the installed packages.
+
+- Wine Staging 11.23 is built and packaged by the macOS Wine builds project. Wine is copyright the Wine project and contributors, and is available under LGPL-2.1-or-later. Wine Staging patches are also available from the Wine Staging project. The macOS package includes Wine Gecko 2.47.4, Wine Mono 11.3.0, GStreamer 1.28.1, MoltenVK, and other libraries with their own terms. [macOS release and package credits](https://github.com/Gcenx/macOS_Wine_builds/releases/tag/11.23), [Wine source and license](https://gitlab.winehq.org/wine/wine), [Wine Staging patches](https://gitlab.winehq.org/wine/wine-staging), [Wine Gecko](https://gitlab.winehq.org/wine/wine-gecko), [Wine Mono](https://gitlab.winehq.org/wine/wine-mono), [GStreamer](https://gstreamer.freedesktop.org/), [MoltenVK](https://github.com/KhronosGroup/MoltenVK)
+- DXVK-macOS 1.10.3-20230507 repack, builtin variant, is the macOS port maintained by Gcenx. DXVK and its macOS port use the zlib license. [DXVK-macOS release](https://github.com/Gcenx/DXVK-macOS/releases/tag/v1.10.3-20230507-repack), [DXVK-macOS source and license](https://github.com/Gcenx/DXVK-macOS), [DXVK upstream](https://github.com/doitsujin/dxvk)
+- Rosetta 2 is Apple software installed through macOS. [Apple's installation instructions](https://support.apple.com/102527)
